@@ -1,1 +1,1 @@
-{"total":1,"items":[{"uid":"3146b5f425ce10b014ebcf0779b453a9","name":"SuitRegresion","statistic":{"failed":0,"broken":0,"skipped":0,"passed":30,"unknown":0,"total":30}}]}
+{"total":1,"items":[{"uid":"f8d6f87c027c5085f4a318ced8883941","name":"All suit Test","statistic":{"failed":0,"broken":3,"skipped":0,"passed":55,"unknown":0,"total":58}}]}
